@@ -166,9 +166,9 @@ const shanmathi = {
 
 | Project | Stack | Highlights |
 |:---|:---|:---|
-| 🍔 **[TFC Nation – Food Delivery App](https://github.com/SHanmathi2605/TFC-Nation)** | React.js · TypeScript · Redux · CSS | Dynamic meal listing, cart & checkout flow, pagination, order analytics — deployed live on Netlify |
+| 🍔 **[TFC Nation – Food Delivery App](https://github.com/SHanmathi2605/TFC-Nation)** · [🌐 Live](https://tfcnations.netlify.app/) | React.js · TypeScript · Redux · CSS | Dynamic meal listing, cart & checkout flow, pagination, order analytics — deployed live on Netlify |
 | 🌐 **[Food Delivery Website](https://github.com/SHanmathi2605/Food-delivery/tree/main)** | HTML · CSS | Fully responsive static site with visual-first layout and smooth navigation UX |
-| 📸 **[Photography Studio UI Design](https://github.com/SHanmathi2605/Photography-Studio-UI)** | Figma | End-to-end prototype with cross-device responsive layouts, polished aesthetics and UX flow |
+| 📸 **[Photography Studio UI Design](https://www.figma.com/proto/JrVblxGYc8CSYfBCbw1Xgs/Untitled?node-id=1-2)** | Figma | End-to-end prototype with cross-device responsive layouts, polished aesthetics and UX flow |
 
 </div>
 
@@ -220,7 +220,7 @@ const shanmathi = {
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-shanmathiakshatha%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:shanmathiakshatha@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shanmathi%20K-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/shanmathik)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shanmathi%20K-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shanmathi-k-5218a228a)
 [![GitHub](https://img.shields.io/badge/GitHub-SHanmathi2605-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SHanmathi2605)
 [![Location](https://img.shields.io/badge/📍-Tirupur%2C%20Tamil%20Nadu%2C%20India-38BDAE?style=flat-square)](https://maps.google.com/?q=Tirupur,Tamil+Nadu,India)
 
