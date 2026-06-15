@@ -4,8 +4,8 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hi+There!+I'm+Shanmathi+K+%F0%9F%91%8B;Frontend+Developer+%7C+React.js+Enthusiast;UI%2FUX+Designer+%7C+Figma+Expert;B.Tech+AI+%26+DS+%40+VCET+%7C+CGPA+8.73)](https://readme-typing-svg.demolab.com)
 
-[![Profile Views](https://komarev.com/ghpvc/?username=shanmathik&color=70a5fd&style=flat-square&label=Profile+Views)](https://github.com/shanmathik)
-[![GitHub followers](https://img.shields.io/github/followers/shanmathik?style=flat-square&color=70a5fd&labelColor=0d1117)](https://github.com/shanmathik)
+[![Profile Views](https://komarev.com/ghpvc/?username=SHanmathi2605&color=70a5fd&style=flat-square&label=Profile+Views)](https://github.com/SHanmathi2605)
+[![GitHub followers](https://img.shields.io/github/followers/SHanmathi2605?style=flat-square&color=70a5fd&labelColor=0d1117)](https://github.com/SHanmathi2605)
 
 </div>
 
@@ -83,11 +83,11 @@ const shanmathi = {
 
 <div align="center">
 
-<a href="https://github.com/SHanmathi2605/TFC-Nation">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=shanmathik&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
+<a href="https://github.com/SHanmathi2605">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SHanmathi2605&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
 </a>
-<a href="https://github.com/SHanmathi2605/Food-delivery/tree/main">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shanmathik&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
+<a href="https://github.com/SHanmathi2605">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHanmathi2605&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
 </a>
 
 </div>
@@ -98,7 +98,7 @@ const shanmathi = {
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=shanmathik&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://streak-stats.demolab.com?user=shanmathik)
+[![GitHub Streak](https://streak-stats.demolab.com?user=SHanmathi2605&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://streak-stats.demolab.com?user=shanmathik)
 
 </div>
 
@@ -108,7 +108,7 @@ const shanmathi = {
 
 <div align="center">
 
-[![Shanmathi's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=shanmathik&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true)](https://github-readme-activity-graph.vercel.app/graph?username=shanmathik)
+[![Shanmathi's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=SHanmathi2605&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true)](https://github-readme-activity-graph.vercel.app/graph?username=SHanmathi2605)
 
 </div>
 
@@ -118,7 +118,7 @@ const shanmathi = {
 
 <div align="center">
 
-[![Trophies](https://github-profile-trophy.vercel.app/?username=shanmathik&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github-profile-trophy.vercel.app/?username=shanmathik)
+[![Trophies](https://github-profile-trophy.vercel.app/?username=SHanmathi2605&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github-profile-trophy.vercel.app/?username=SHanmathi2605)
 
 </div>
 
@@ -166,9 +166,9 @@ const shanmathi = {
 
 | Project | Stack | Highlights |
 |:---|:---|:---|
-| 🍔 **[TFC Nation – Food Delivery App](https://github.com/shanmathik)** | React.js · TypeScript · Redux · CSS | Dynamic meal listing, cart & checkout flow, pagination, order analytics — deployed live on Netlify |
-| 🌐 **[Food Delivery Website](https://github.com/shanmathik)** | HTML · CSS | Fully responsive static site with visual-first layout and smooth navigation UX |
-| 📸 **[Photography Studio UI Design](https://github.com/shanmathik)** | Figma | End-to-end prototype with cross-device responsive layouts, polished aesthetics and UX flow |
+| 🍔 **[TFC Nation – Food Delivery App](https://github.com/SHanmathi2605/TFC-Nation)** | React.js · TypeScript · Redux · CSS | Dynamic meal listing, cart & checkout flow, pagination, order analytics — deployed live on Netlify |
+| 🌐 **[Food Delivery Website](https://github.com/SHanmathi2605/Food-delivery/tree/main)** | HTML · CSS | Fully responsive static site with visual-first layout and smooth navigation UX |
+| 📸 **[Photography Studio UI Design](https://github.com/SHanmathi2605/Photography-Studio-UI)** | Figma | End-to-end prototype with cross-device responsive layouts, polished aesthetics and UX flow |
 
 </div>
 
@@ -221,7 +221,7 @@ const shanmathi = {
 
 [![Email](https://img.shields.io/badge/Email-shanmathiakshatha%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:shanmathiakshatha@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Shanmathi%20K-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/shanmathik)
-[![GitHub](https://img.shields.io/badge/GitHub-shanmathik-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shanmathik)
+[![GitHub](https://img.shields.io/badge/GitHub-SHanmathi2605-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SHanmathi2605)
 [![Location](https://img.shields.io/badge/📍-Tirupur%2C%20Tamil%20Nadu%2C%20India-38BDAE?style=flat-square)](https://maps.google.com/?q=Tirupur,Tamil+Nadu,India)
 
 </div>
