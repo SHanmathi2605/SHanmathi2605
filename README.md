@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hi+There!+I'm+Shanmathi+K+%F0%9F%91%8B;Frontend+Developer+%7C+React.js+Enthusiast;UI%2FUX+Designer+%7C+Figma+Expert;B.Tech+AI+%26+DS+%40+VCET+%7C+CGPA+8.73)](https://readme-typing-svg.demolab.com)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hi+There!+I'm+Shanmathi+K;Frontend+Developer+%7C+React.js+Enthusiast;UI%2FUX+Designer+%7C+Figma+Expert;B.Tech+AI+%26+DS+%40+VCET+%7C+CGPA+8.73)](https://readme-typing-svg.demolab.com)
 
 [![Profile Views](https://komarev.com/ghpvc/?username=SHanmathi2605&color=70a5fd&style=flat-square&label=Profile+Views)](https://github.com/SHanmathi2605)
 [![GitHub followers](https://img.shields.io/github/followers/SHanmathi2605?style=flat-square&color=70a5fd&labelColor=0d1117)](https://github.com/SHanmathi2605)
