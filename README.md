@@ -114,13 +114,6 @@ const shanmathi = {
 
 ---
 
-## 🏆 Trophy Wall
-
-<div align="center">
-
-[![Trophies](https://github-profile-trophy.vercel.app/?username=SHanmathi2605&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github-profile-trophy.vercel.app/?username=SHanmathi2605)
-
-</div>
 
 ---
 
